@@ -1,0 +1,139 @@
+/* NovaEdge Studio — Fast Single-Page Stylesheet */
+:root {
+  --bg: #0b0f19;
+  --bg-alt: #111726;
+  --card: rgba(255, 255, 255, 0.04);
+  --border: rgba(255, 255, 255, 0.09);
+  --primary: #4f7cff;
+  --accent: #00d4ff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: #e2e8f0;
+  overflow-x: hidden;
+}
+
+.custom-nav {
+  background: rgba(11, 15, 25, 0.78);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  transition: background 0.25s ease;
+}
+
+.brand-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  display: inline-grid;
+  place-items: center;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.hero-section {
+  min-height: 92vh;
+  padding-top: 84px;
+  background:
+    radial-gradient(circle at 15% 25%, rgba(79, 124, 255, 0.16), transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba(0, 212, 255, 0.12), transparent 40%);
+}
+
+.fw-extrabold {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #60a5fa, #00d4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-section-alt {
+  background-color: var(--bg-alt);
+}
+
+.glass-card,
+.service-card,
+.work-card,
+.pricing-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.service-card:hover,
+.work-card:hover,
+.pricing-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(79, 124, 255, 0.45);
+}
+
+.pricing-card.featured {
+  border-color: rgba(79, 124, 255, 0.6);
+  background: linear-gradient(180deg, rgba(79, 124, 255, 0.12), rgba(255, 255, 255, 0.03));
+}
+
+.stat-box {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border);
+}
+
+.icon-circle {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: rgba(79, 124, 255, 0.14);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  font-size: 1.15rem;
+}
+
+.custom-accordion .accordion-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px !important;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.custom-accordion .accordion-button {
+  background: transparent;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: none;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+  color: #60a5fa;
+}
+
+.custom-accordion .accordion-button::after {
+  filter: invert(1);
+}
+
+.custom-input {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid var(--border) !important;
+  color: #fff !important;
+  border-radius: 10px;
+}
+
+.custom-input:focus {
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 0 3px rgba(79, 124, 255, 0.25) !important;
+}
+
+.custom-input option {
+  background: #111726;
+  color: #fff;
+}
